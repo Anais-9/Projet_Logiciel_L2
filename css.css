@@ -1,0 +1,235 @@
+body { 
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0fdf4; 
+    margin: 0;
+    color: #2f4f2f; }
+header, footer { 
+    background: #4caf50;
+    color: white; 
+    text-align: center; 
+    padding: 20px; }
+nav { 
+    background: #81c784;
+    text-align: center;
+    padding: 10px; }
+nav a { 
+    margin: 0 15px;
+    color: white; 
+    text-decoration: none; 
+    font-weight: bold; }
+main { 
+    padding: 30px; 
+    text-align: center; }
+   
+fieldset{
+    padding: 20px;
+}
+
+
+
+
+.serres-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.serre-link {
+    display: block;
+    text-decoration: none;
+}
+
+.serre {
+    background: #e8f5e9;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.serre:hover {
+    transform: scale(1.05);
+}
+
+.serre h3 {
+    font-size: 1.5rem;
+    color: #27ae60;
+    margin-top: 10px;
+}
+
+.serre p {
+    font-size: 1rem;
+    color: #555;
+    margin-top: 10px;
+    line-height: 1.4;
+}
+
+
+.serre.invisible {
+    visibility: hidden;
+    pointer-events: none;
+}
+
+
+.countries {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.country-img {
+    text-align: center;
+    width: 160px;
+}
+
+.country-img img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.country-img img:hover {
+    transform: scale(1.05);
+}
+
+.country-img p {
+    margin-top: 0.5rem;
+    font-weight: bold;
+    color: #2f4f2f;
+}
+
+#h3log{
+    text-align: center;
+}
+
+#btnSerre{
+    text-decoration: none;
+    margin-left: auto;
+    background: #e8f5e9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    float: right;
+    padding:2px;
+    border: 2px;
+    border-radius: 2px;
+    color: #090909;
+}
+
+.texteSerre h2{
+    color: #27ae60;
+    text-align: center;
+}
+
+.affichePlante{
+    background: #e8f5e9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding:2px;
+    border: 2px;
+    border-radius: 2px;
+
+    
+}
+
+.affichePlante-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.boutonAcheter{
+    text-decoration: none;
+    float: right;
+    color: #015512;
+    margin-right: 10px;
+}
+
+.boutonParrain{
+    text-decoration: none;
+    float: right;
+    color: #015512;
+    margin-right: 10px;
+}
+
+
+.boutonAjoutPlante{
+    text-decoration: none;
+    color: #015512;
+}
+.boutonAjoutVisite{
+    text-decoration: none;
+    color: #015512;
+}
+
+
+
+.section-visites h2 {
+    color: #27ae60;
+    margin-bottom: 10px;
+}
+
+.more a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2f4f2f;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.more a:hover {
+    color: #1b5e20;
+}
+
+.atelier {
+    background: #e8f5e9;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    max-width: 700px;
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.atelier:hover {
+    transform: scale(1.03);
+}
+
+.atelier h3 {
+    font-size: 1.8rem;
+    color: #388e3c;
+    margin-bottom: 10px;
+}
+
+.atelier p {
+    font-size: 1.1rem;
+    color: #2f4f2f;
+    margin: 8px 0;
+}
+
+.messageRouge{
+    color: #fdfdfd;
+    background-color: #f90202;
+}
+
+#session{
+    background: #4caf50;
+    color: white; 
+    text-align: center; 
+    padding: 20px; 
+}
